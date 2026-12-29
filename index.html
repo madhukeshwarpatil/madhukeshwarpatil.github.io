@@ -19,13 +19,17 @@
   if (!calm && gl && !slow) d.classList.add('live');
 })();
 </script>
-  <script type="module" crossorigin src="./assets/index-BOfTLewS.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D8sY4dyf.css">
+  <script type="module" crossorigin src="./assets/index-b7wueMUU.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CqSrQRnT.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="room">
+  <video class="backdrop" id="intro" width="1280" height="720" muted playsinline preload="auto" poster="./intro-last.jpg" aria-label="Video introduction by Madhukeshwar Patil">
+    <source src="./intro.mp4" type="video/mp4">
+    <track id="intro-track" kind="captions" src="./intro.vtt" srclang="en" label="English">
+  </video>
   <header class="top">
     <a class="name" href="#main">Madhukeshwargouda Patil</a>
     <nav aria-label="Main">
@@ -46,22 +50,15 @@
         <a class="btn solid" href="mailto:madhukeshwarpatil@gmail.com">Email me</a>
         <a class="btn line" href="/Madhukeshwargouda_Patil_Resume.pdf" download>Download resume</a>
       </div>
-    </div>
-    <figure class="film" aria-label="Video introduction">
-      <video id="intro" width="1280" height="720" muted playsinline preload="metadata" poster="./intro-last.jpg" controls>
-        <source src="./intro.mp4" type="video/mp4">
-        <track id="intro-track" kind="captions" src="./intro.vtt" srclang="en" label="English">
-      </video>
-      <p class="caption-line" id="caption"></p>
-      <div class="film-bar">
+      <div class="film">
         <div class="film-buttons" hidden>
-          <button type="button" class="btn small solid" id="v-sound">Play with sound</button>
-          <button type="button" class="btn small line" id="v-toggle"><span class="hold">Pause</span></button>
-          <button type="button" class="btn small line" id="v-cc" aria-pressed="true">Captions</button>
+          <button type="button" class="link" id="v-sound">Play with sound</button>
+          <button type="button" class="link" id="v-toggle">Pause</button>
         </div>
-        <figcaption>AI-generated video introduction</figcaption>
+        <p>AI-generated video introduction</p>
       </div>
-    </figure>
+      <p class="caption-line" id="caption"></p>
+    </div>
   </section>
 </div>
 
