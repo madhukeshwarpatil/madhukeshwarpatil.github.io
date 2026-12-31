@@ -7,6 +7,7 @@
 <meta name="description" content="Technical Lead in cloud and platform engineering, based in Berlin. AWS infrastructure for 9M+ users and reliability for a fintech with 60M+ users.">
 <meta name="theme-color" content="#b0a492">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="./assets/archivo-latin-wdth-normal-BiZWqQLQ.woff2" crossorigin>
 <script>
 // Decide before first paint whether this device gets live 3D or still images, so nothing shifts later.
 (function () {
@@ -19,33 +20,38 @@
   if (!calm && gl && !slow) d.classList.add('live');
 })();
 </script>
-  <script type="module" crossorigin src="./assets/index-_oZqjUJA.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-sFJiAD7E.css">
+  <script type="module" crossorigin src="./assets/index-B2a33_a0.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CClYqXnU.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<header class="top" id="bar">
+  <a class="name" href="#top">Madhukeshwargouda Patil</a>
+  <button type="button" class="menu-button" popovertarget="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="menu" popover aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="journey" id="top">
 <div class="room">
+  <div class="screen">
   <video class="backdrop" id="intro" width="1280" height="832" muted playsinline preload="auto" poster="./welcome.jpg" aria-label="Video introduction by Madhukeshwar Patil">
     <source src="./welcome.mp4" type="video/mp4">
     <track id="intro-track" kind="captions" src="./welcome.vtt" srclang="en" label="English">
   </video>
-  <header class="top">
-    <a class="name" href="#main">Madhukeshwargouda Patil</a>
-    <nav aria-label="Main">
-      <a class="wide" href="#work">Work</a>
-      <a class="wide" href="#skills">Skills</a>
-      <a class="wide" href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main id="main" tabindex="-1">
+  </div>
+  <div id="main" tabindex="-1">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-text">
       <h1 id="hero-title">I keep platforms steady for millions of people.</h1>
-      <p class="role">Technical Lead, Cloud &amp; Platform Engineering, Berlin</p>
-      <p class="lede">At Robosoft Technologies I built AWS infrastructure for a streaming platform with 9M+ users, and led the reliability team for a fintech with 60M+ users.</p>
+      <p class="role">Cloud, Platform and Site Reliability Engineer, Berlin</p>
+      <p class="lede">I have more than nine years in software, DevOps and reliability. As a Technical Lead at Robosoft Technologies, I led cloud delivery for a streaming platform with 9M+ users and the reliability team for a fintech with 60M+ users.</p>
+      <p class="now">Open to part-time opportunities. Currently pursuing an MSc in Berlin, graduating in April 2027.</p>
       <div class="actions">
         <a class="btn solid" href="mailto:madhukeshwarpatil@gmail.com">Email me</a>
         <a class="btn line" href="/Madhukeshwargouda_Patil_Resume.pdf" download>Download resume</a>
@@ -63,78 +69,85 @@
       <p class="caption-line" id="caption"></p>
     </div>
   </section>
+  </div>
 </div>
 
-<section class="scale" id="work" aria-label="Work">
-  <div class="stage" id="stage-work">
-    <img class="poster" src="./stills/bridge.webp" alt="" width="1200" height="1000">
-    <div class="tags" id="tags" aria-hidden="true"></div>
-    <div class="stage-foot">
-      <p class="stage-label" id="stage-label" aria-hidden="true"></p>
-      <button type="button" class="btn small line" id="motion" hidden>Pause motion</button>
+<div class="stage" id="stage">
+  <div class="tags" id="tags" aria-hidden="true"></div>
+  <button type="button" class="link" id="motion" hidden>Pause motion</button>
+</div>
+
+<section class="work" id="work" aria-label="Work">
+  <article class="chapter" data-station="bridge" aria-labelledby="ott">
+    <div class="copy">
+      <h2 id="ott">A streaming platform, launched globally in 90 days</h2>
+      <p class="meta">The Chosen OTT, Oct 2025 to Apr 2026<br>Technical Lead at Robosoft Technologies, for its client Come and See Foundation</p>
+      <p>I designed the AWS architecture and led cloud and DevOps delivery through launch and growth.</p>
+      <dl class="figures">
+        <div><dd>9M+</dd><dt>users</dt></div>
+        <div><dd>20M+</dd><dt>sessions</dt></div>
+        <div><dd>8K+</dd><dt>requests a second, at peak</dt></div>
+      </dl>
+      <h3>What I built</h3>
+      <ul class="plain">
+        <li>Reusable Terraform modules shared by development, staging and production</li>
+        <li>GitHub Actions pipelines that build, test and deploy</li>
+      </ul>
+      <div class="try">
+        <label for="day">Drag to build it day by day</label>
+        <input type="range" id="day" min="0" max="90" value="0">
+        <output id="day-out" aria-live="off" for="day">Day 0 of 90</output>
+      </div>
     </div>
-  </div>
+    <figure class="still"><img src="./assets/bridge-DKvUEmXh.webp" alt="A finished cable-stayed bridge made of ninety planks, one for each day before launch, with small orange traffic crossing it." width="1200" height="1000" loading="lazy"></figure>
+  </article>
 
-  <div class="chapters">
-    <article class="chapter" data-scene="bridge" aria-labelledby="ott">
-      <div class="copy">
-        <h2 id="ott">A streaming platform, launched globally in 90 days</h2>
-        <p class="meta">The Chosen OTT, Oct 2025 to Apr 2026<br>Technical Lead at Robosoft Technologies, for its client Come and See Foundation</p>
-        <p>I designed the AWS architecture and led cloud and DevOps delivery through launch and growth.</p>
-        <dl class="figures">
-          <div><dt>Users</dt><dd>9M+</dd></div>
-          <div><dt>Sessions</dt><dd>20M+</dd></div>
-          <div><dt>Requests a second, at peak</dt><dd>8K+</dd></div>
-        </dl>
-        <h3>What I built</h3>
-        <ul class="plain">
-          <li>Reusable Terraform modules shared by development, staging and production</li>
-          <li>GitHub Actions pipelines that build, test and deploy</li>
-        </ul>
+  <article class="chapter right" data-station="field" aria-labelledby="paypay">
+    <div class="copy">
+      <h2 id="paypay">Four years of reliability for a fintech with 60M+ users</h2>
+      <p class="meta">PayPay, Aug 2021 to Sep 2025<br>Software Engineer to Technical Lead at Robosoft Technologies, for its client PayPay Corporation</p>
+      <p>I joined as a software engineer and was promoted to Technical Lead. I led a five-engineer SRE team responsible for production operations and incident response.</p>
+      <h3>Seeing problems</h3>
+      <p>I managed New Relic, Grafana and VictoriaMetrics to improve monitoring and alerting.</p>
+      <h3>Handling incidents</h3>
+      <p>I strengthened the team’s runbooks, escalation steps and <span class="nb">post-incident</span> reviews.</p>
+      <div class="try">
+        <button type="button" class="btn line" id="incident">Start an incident</button>
+        <p id="incident-out" role="status">Or press anywhere on the field</p>
       </div>
-      <figure class="still"><img src="./stills/bridge.webp" alt="A finished cable-stayed bridge made of ninety planks, one for each day before launch, with small orange traffic crossing it." width="1200" height="1000" loading="lazy"></figure>
-    </article>
+    </div>
+    <figure class="still"><img src="./assets/field-dark-CC5WkXcg.webp" alt="A round field of level white pins with one orange spike, held inside a thin ring." width="1200" height="1000" loading="lazy"></figure>
+  </article>
 
-    <article class="chapter" data-scene="field" aria-labelledby="paypay">
-      <div class="copy">
-        <h2 id="paypay">Four years of reliability for a fintech with 60M+ users</h2>
-        <p class="meta">PayPay, Aug 2021 to Sep 2025<br>Software Engineer to Technical Lead at Robosoft Technologies, for its client PayPay Corporation</p>
-        <p>I joined as a software engineer and was promoted to Technical Lead. I led a five-engineer SRE team responsible for production operations and incident response.</p>
-        <h3>Seeing problems</h3>
-        <p>I managed New Relic, Grafana and VictoriaMetrics to improve monitoring and alerting.</p>
-        <h3>Handling incidents</h3>
-        <p>I strengthened the team’s runbooks, escalation steps and <span class="nb">post-incident</span> reviews.</p>
-      </div>
-      <figure class="still"><img src="./stills/field.webp" alt="A round field of level white pins with one orange spike, held inside a thin ring." width="1200" height="1000" loading="lazy"></figure>
-    </article>
-
-    <article class="chapter" id="earlier" data-scene="layers" aria-labelledby="earlier-title">
-      <div class="copy">
-        <h2 id="earlier-title">Before that, five years of <span class="nb">full-stack</span> development</h2>
-        <p class="meta">Jul 2016 to Aug 2021<br>Software Engineer at Indust Logistik Technologies Pvt. Ltd., India</p>
-        <p>I built SaaS and business applications with .NET&nbsp;MVC, C#, SQL Server and JavaScript.</p>
-      </div>
-      <figure class="still"><img src="./stills/layers.webp" alt="Three layers of one product: a database at the bottom, application code in the middle and an interface on top." width="1200" height="1000" loading="lazy"></figure>
-    </article>
-  </div>
+  <article class="chapter" id="earlier" data-station="layers" aria-labelledby="earlier-title">
+    <div class="copy">
+      <h2 id="earlier-title">Before that, five years of <span class="nb">full-stack</span> development</h2>
+      <p class="meta">Jul 2016 to Aug 2021<br>Software Engineer at Indust Logistik Technologies Pvt. Ltd., India</p>
+      <p>I built SaaS and business applications with .NET&nbsp;MVC, C#, SQL Server and JavaScript.</p>
+      <div class="try"><button type="button" class="btn line" id="open">Close the layers</button></div>
+    </div>
+    <figure class="still"><img src="./stills/layers.webp" alt="Three layers of one product: a database at the bottom, application code in the middle and an interface on top." width="1200" height="1000" loading="lazy"></figure>
+  </article>
 </section>
 
-<section class="skills wrap" id="skills" aria-labelledby="skills-title">
-  <h2 id="skills-title" data-reveal>What I work with, and what I use it for</h2>
-  <dl class="uses" data-reveal>
-    <div><dt>Run cloud infrastructure</dt><dd>AWS: EC2, ECS, Lambda, S3, RDS, CloudFront, IAM, VPC, Route 53 and API Gateway</dd></div>
-    <div><dt>Set up environments from code</dt><dd>Terraform, Ansible and Chef</dd></div>
-    <div><dt>Build, check and release</dt><dd>GitHub Actions, Jenkins, Docker, Git, SonarQube and JFrog Artifactory</dd></div>
-    <div><dt>Spot and answer incidents</dt><dd>Grafana, New Relic, VictoriaMetrics, Datadog, CloudWatch and PagerDuty</dd></div>
-    <div><dt>Write software and work with data</dt><dd>Python, Bash, C#, JavaScript, SQL Server and TiDB</dd></div>
-    <div><dt>Run containers in a cluster</dt><dd>Kubernetes: set up a client’s development cluster with one master and two worker nodes</dd></div>
-    <div><dt>Code and review with AI</dt><dd>GitHub Copilot, Cursor, Claude and Antigravity</dd></div>
-  </dl>
-</section>
-
-<section class="education wrap" id="education" aria-labelledby="edu-title">
-  <h2 id="edu-title" data-reveal>Education</h2>
-  <div class="degrees" data-reveal>
+<div class="panel">
+  <section id="skills" aria-labelledby="skills-title">
+    <h2 id="skills-title">What I work with, and what I use it for</h2>
+    <dl class="uses core">
+      <div><dt>Run cloud infrastructure</dt><dd>AWS: EC2, ECS, Lambda, S3, RDS, CloudFront, IAM, VPC, Route 53 and API Gateway</dd></div>
+      <div><dt>Set up environments from code</dt><dd>Terraform, Ansible and Chef</dd></div>
+      <div><dt>Build, check and release</dt><dd>GitHub Actions, Jenkins, Docker, Git, SonarQube and JFrog Artifactory</dd></div>
+      <div><dt>Spot and answer incidents</dt><dd>Grafana, New Relic, VictoriaMetrics, Datadog, CloudWatch and PagerDuty</dd></div>
+    </dl>
+    <dl class="uses more">
+      <div><dt>Write software and work with data</dt><dd>Python, Bash, C#, JavaScript, SQL Server and TiDB</dd></div>
+      <div><dt>Run containers in a cluster</dt><dd>Kubernetes: set up a client’s development cluster with one master and two worker nodes</dd></div>
+      <div><dt>Code and review with AI</dt><dd>GitHub Copilot, Cursor, Claude and Antigravity</dd></div>
+    </dl>
+  </section>
+  <section id="education" aria-labelledby="edu-title">
+    <h2 id="edu-title">Education</h2>
+  <div class="degrees">
     <article>
       <h3>MSc Data Science, AI &amp; Digital Business</h3>
       <p>GISMA University of Applied Sciences, Berlin</p>
@@ -146,10 +159,12 @@
       <p class="meta">Sep 2012 to Jun 2016</p>
     </article>
   </div>
-</section>
+  </section>
+</div>
 
-<section class="contact" id="contact" aria-labelledby="contact-title">
-  <div class="contact-text" data-reveal>
+<div class="slot" id="slot"></div>
+<section class="chapter contact" id="contact" data-station="pipeline" aria-labelledby="contact-title">
+  <div class="copy">
     <h2 id="contact-title">Hiring for cloud, platform, DevOps or SRE?</h2>
     <a class="mail" href="mailto:madhukeshwarpatil@gmail.com">madhukeshwarpatil@<wbr>gmail.com</a>
     <div class="actions">
@@ -162,10 +177,9 @@
       <div><dt>Languages</dt><dd>English (full professional), Hindi (professional working), Kannada (native), German (beginner, learning)</dd></div>
       <div><dt>Based in</dt><dd>Berlin, Germany</dd></div>
     </dl>
+    <div class="try"><button type="button" class="link" id="run">Run the pipeline again</button></div>
   </div>
-  <div class="stage settled" id="stage-contact">
-    <img class="poster" src="./stills/pipeline.webp" alt="A delivery line with build and test stations. An orange block has passed both and is on its way to the one open place in a white platform." width="1200" height="1000" loading="lazy">
-  </div>
+  <figure class="still"><img src="./stills/pipeline.webp" alt="A delivery line with build and test stations. An orange block has passed both and is on its way to the one open place in a white platform." width="1200" height="1000" loading="lazy"></figure>
 </section>
 </main>
 
